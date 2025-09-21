@@ -4,6 +4,23 @@ ddcmod can read/write the monitor propertities by ddc protocol.
 
 ddcmod depends on `ddcutil` to detect the i2c device, so it's not a complete alternative of ddcutil. But it works much faster than ddcutil if `ddcmod --init` was executed.
 
+## Installation
+
+You could build it from source with `cargo`:
+
+```
+git clone https://github.com/levinion/ddcmod.git
+cargo install --path .
+```
+
+Or:
+
+```
+cargo install --git https://github.com/levinion/ddcmod --force
+```
+
+## Usage
+
 The proper way of using ddcmod is below:
 
 1. call `ddcmod --init` when the system starts.
